@@ -1,0 +1,618 @@
+ /* */ /* h1 { 
+        color :red;
+    }
+p {
+    color :dimgrey;
+}
+button {
+    color :white;
+    background-color :limegreen;
+}
+body {
+    background-color :#ffff00;
+} */
+/* p {
+    text-align : center;
+} */
+
+/* h1 {
+    text-align : center;
+    text-decoration : blue double underline;
+} */
+/* 
+#h1 {
+    font-weight : normal ;
+}
+#h3 {
+    font-weight : 100 ;
+}
+a {
+    text-decoration :none; 
+}
+#one {
+    font-family : arial;
+}
+#two {
+    font-family : 'Segoe UI'; */
+
+/* #headingone {
+    color:red;
+}
+.myclass {
+    color:chocolate;
+}
+#box {
+    background-color:red;
+    color: blue
+}
+.heading {
+    color :red;
+}
+button {
+    color :green
+} */
+
+
+
+/* 
+#one {
+    font-size : 25px;
+    line-height : 45px;
+    text-transform : capitalize;
+}
+#two {
+    font-size : 10px;
+
+}
+* {
+    font-family : 'Times New Roman', Times, serif;
+}
+h1 {
+    text-align : center;
+    text-transform : capitalize
+}
+#outer {
+    font-size : 25px;
+}
+#inner {
+    font-size :10px;
+}
+ */
+
+
+
+/* css level 2 */
+
+/* div {
+
+    height : 100px;
+    background-color: pink;
+    width :100px;
+    border : 1px dashed magenta;
+    padding : 10px 4px 3px 20px;
+    margin: 25px; */
+/* div {
+    height : 100px;
+    width : 100px;
+    background-color : green;
+    border-radius: 50%;
+} */
+
+/* * {
+    padding : 0;
+    margin : 0;
+    color : white; */
+/* #navbar {
+    height : 60px;
+    background-color:#0f1111;
+}
+button {
+    background-color : #f08804;
+}
+#logo {
+    color: #f08804;
+}
+a {
+    margin-right : 200px;
+    text-decoration : none;
+}
+
+#box1 {
+    background-color : rgba(0, 255, 0, 0.5);
+    height : 100px;
+    width : 100px;
+    display : inline-block;
+}
+
+#box2 {
+    background-color : rgba(0, 255, 0, 0.75);
+    height : 100px;
+    width : 100px;
+    display : inline-block;
+}
+
+#box3 {
+    background-color : rgba(0, 255, 0, 1);
+    height : 100px;
+    width : 100px;
+    display : inline-block;
+}
+.contentbox {
+    height : 100px;
+    width : 100px;
+}
+div {
+    border : 2px solid blue;
+}
+footer {
+    background-color: black;
+    color : white;
+    text-align : center;
+} */
+ /* div {
+    color : white;
+    height : 100px;
+    width : 100px;
+    background-color :aqua;
+    border : 2px solid black;
+    display : inline-block;
+}
+body {
+    background-image: url("background-photo.jpg") ;
+    background-size :contain;
+    background-repeat: no-repeat;
+} */
+/* div {
+    color : white;
+    height : 200px;
+    width : 200px;
+    background-image : url("background-photo.jpg");
+    background-size : cover;
+    position : fixed;
+    right : 0px;
+    top : 34px;
+} */
+
+
+ /* css level 4 */
+
+ /* body {
+    text-align : center;
+ }
+ div {
+    height : 100px;
+    width : 50px;
+    display : inline-block;
+    border : 2px solid black;
+ }
+#container {
+    height : 300px;
+    width : 700px;
+    display : flex;
+    flex-direction : row;
+    /* flex-wrap: wrap; */
+    /* justify-content : space-evenly;
+    align-content : flex-end; */
+/* }
+#box1 {
+    background-color:aqua;
+    flex-grow : 1;
+}
+#box2 {
+    background-color:pink;
+    flex-grow: 1;
+}
+#box3 {
+    background-color:darkkhaki;
+}
+#box4 {
+    background-color:indianred;
+}
+#box5 {
+    background-color:steelblue;
+} */
+/* .navbar {
+    background-color : aqua;
+    display : flex;
+    justify-content : space-evenly;
+}
+a {
+    text-decoration : none;
+    color : white;
+}
+li {
+    list-style-type : none;
+    display : inline;
+}
+#outer {
+    height : 200px;
+    width : 200px;
+    background-color: blue;
+    display : flex;
+    justify-content: center;
+    align-items : center;  
+}
+#inner {
+    height : 100px;
+    width : 100px;
+    background-color: darkcyan;
+} */
+
+
+/* div {
+    height : 100px;
+    width : 100px;
+    background-color : coral;
+}
+@media (max-width : 300px) {
+       div {
+        background-color: green;
+    }
+}
+
+@media (min-width : 300px) and (max-width : 400px) {
+       div {
+        background-color: blue;
+    }
+}
+@media (min-width : 400px) and (max-width : 600px) {
+       div {
+        background-color: red;
+    }
+}
+@media (min-width : 600px) {
+       div {
+        background-color: blue;
+    }
+} */
+ /* css level 5 */
+/* div {
+    height : 100px;
+    width : 100px;
+    background-color : aquamarine;
+    border : 2px solid black;
+    position : absolute;
+    top : 200px;
+    left : 150px;
+    transition : all 2s ease-in 0.5s; */
+    /* transform: rotate(360deg); */
+    /* animation-name : colorAnimate;
+    animation-duration : 2s;
+    animation-timing-function: ease-in;
+    animation-iteration-count : infinite;
+    animation-delay : 1s;
+    animation-direction: alternate-reverse; */
+    /* animation : colorAnimate 4s ease-in 1s infinite normal;
+} 
+@keyframes colorAnimate {
+    0% {
+        left: 0px;
+        background-color: aquamarine;
+    }
+    50% {
+        background-color: blue;
+    }
+    75% {
+        background-color : black
+    }
+    100% {
+         left: 150px;
+         background-color: coral;
+         color : white;
+        }
+}
+div:hover { */
+    /* background-color : red;
+    color : white;
+    font-size : 20px; */
+    /* transform: rotate(360deg); */
+    /* transform : translate(100px, 100px); */
+    /* transform : skew(180deg)
+}
+div:active {
+    background-color : yellow;
+    color : black;
+}
+ */
+/* 
+ .loader {
+    height : 100px;
+    width : 100px;
+    border-radius : 50%;
+     border: 16px solid #f3f3f3; /* Light grey base border */
+  /* border-top: 16px solid #3498db;
+    animation : spinAnimation 1s ease-in-out infinite normal;
+ }
+@keyframes spinAnimation {
+    from {
+        transfrom : rotate(0deg);
+    }
+    to {
+        transform : rotate(360deg);
+    }
+ } */ 
+
+
+ /* project :- Amazon websites cloan  */
+ * {
+    margin : 0;
+    font-family : arial;
+    border : border-box;
+ }
+ 
+ .navbar {
+    height : 60px;
+    background-color :  #0f1111;
+    color : white;
+    display : flex;
+    align-items : center;
+    justify-content : space-evenly;
+ }
+
+ .nav-logo {
+    height : 50px;
+    width : 110px;
+
+ }
+
+ .logo {
+    background-image :url("amazon_logo.webp");
+    background-size: cover;
+    height : 50px;
+    width : 100%; 
+}
+
+.border {
+    border : 1.5px solid transparent;
+}
+
+.border:hover {
+    border : 1.5px solid white;
+}
+
+/* box2 */
+
+.add-first {
+    color : #cccccc;
+    font-size :0.85rem;
+    margin-left :14px;
+
+}
+
+.add-sec {
+    font-size : 1rem;
+    margin-left : 2px;
+}
+
+.addicon {
+    display : flex;
+    align-items : center;
+}
+
+/* box3 */
+
+.navsearch {
+    display : flex;
+    justify-content : space-evenly;
+    background-color :pink;
+    width : 620px;
+    height : 40px;
+    border-radius : 4px;  
+}
+
+.search-select {
+    background-color : #f3f3f3;
+    width : 50px;
+    text-align : center;
+    border-top-left-radius : 4px;
+    border : none;
+}
+
+.search-input {
+    width : 100%;
+    font-size : 1rem;
+    border : none;
+}
+
+.search-icon {
+    width : 40px;
+    height : 40px;
+    background-color : #febd69;
+    display : flex;
+    justify-content : center;
+    align-items : center;
+    font-size : 1rem;
+    border-radius : 3px;
+    color : #0f1111;
+
+}
+
+/* box4 */
+
+span {
+    font-size : 0.7rem;
+}
+
+.nav-second {
+    font-size : 0.85;
+    font-weight : 700;
+}
+
+.navsearch:hover {
+    border : 2px solid orange;
+}
+
+.nav-card i {
+    font-size : 25px;
+}
+
+.nav-card {
+    font-size : 0.85rem;
+    font-weight : 700;
+}
+
+/* panel */
+
+.panel {
+    height : 40px;
+    background-color : #222f32;
+    color : white;
+    display : flex;
+    align-items : center;
+    justify-content : space-evenly;
+}
+
+.panel-option p {
+    display : inline;
+    margin-left : 15px;
+}
+
+.panel-option {
+    width : 70%;
+    font-size : 0.85rem;
+
+}
+
+.panel-deals {
+    font-size: 0.9rem;
+    font-weight : 600;
+}
+
+/* hero section */
+
+.hero-section {
+    height : 350px;
+    background-image: url("hero-section.jpg");
+    background-size : cover;
+    display : flex;
+    justify-content : center;
+    align-items : flex-end;
+}
+
+.hero-msg {
+    background-color : white;
+    color : black;
+    height : 40px;
+    width : 80%;
+    display : flex;
+    justify-content : center;
+    align-items : center;
+    font-size : 0.85rem;
+    margin-bottom : 20px;
+}
+
+.hero-msg a {
+    color : #007185;
+}
+
+/* shop section */
+
+.shop-section {
+    display : flex;
+    flex-wrap : wrap;
+    justify-content : space-evenly;
+    background-color : #e2e7e6;
+}
+
+.box {
+    height : 400px;
+    width : 23%;
+    background-color : white;
+    /* border : 2px solid black; */
+    padding : 20px 0px 15px;
+    margin-top : 14px;
+}
+
+.box-img {
+    height : 300px;
+    width : 95%;
+    background-size : cover;
+    background-repeat : no-repeat;
+}
+
+.box-content {
+    margin-left : 1rem;
+    margin-right : 1rem; 
+}
+
+.box-content p {
+    color : #007185;
+
+}
+
+/* footer */
+
+footer {
+    margin-top : 15px;
+}
+.foot-panel1 {
+    background-color : #37475a;
+    color : white;
+    height : 50px;
+    display : flex;
+    justify-content : center;
+    align-items: center;
+    font-size : 0.85rem;
+}
+
+.foot-panel2 {
+    background-color: #222f32;
+    color : white;
+    height : 500px;
+    display : flex;
+    justify-content: space-evenly;
+}
+
+ul {
+    margin-top : 20px;
+}
+ul a {
+    display : block;
+    font-size : 0.85rem;
+    margin-top : 10px;
+    color: #dddddd;
+}
+
+.foot-panel3 {
+    background-color :  #222f32;
+    color : white;
+    border-top : 0.5px solid white;
+    height : 60px;
+    display : flex;
+    justify-content :center;
+    align-items : center;
+}
+
+.logo {
+    background-image :url("amazon_logo.webp");
+    background-size: cover;
+    height : 50px;
+    width : 100px; 
+}
+
+.foot-panel4 {
+        background-color :  #222f32;
+        color : white;
+        height : 80px;
+}
+
+.pages {
+    font-size: 0.75rem;
+    padding : 20px; 
+    display : flex;
+    justify-content: center;
+    align-items : center;
+
+}
+
+.pages a {
+    margin-right : 15px;
+    margin-bottom : 5px;
+}
+
+.copyright {
+    font-size : 0.75rem;
+    display : flex;
+    justify-content: center;
+    align-items : center;
+}
